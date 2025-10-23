@@ -1,0 +1,1828 @@
+[
+  {
+    "id": 1,
+    "title": "Product 1",
+    "price": 1844,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product1.jpg",
+      "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.2,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Product 2",
+    "price": 1888,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product2.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 3.7,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Product 3",
+    "price": 1298,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product3.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 3.9,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Product 4",
+    "price": 1805,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product4.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Product 5",
+    "price": 636,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product5.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Product 6",
+    "price": 1549,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product6.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.8,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Product 7",
+    "price": 1883,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product7.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 3.7,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Product 8",
+    "price": 369,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product8.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Product 9",
+    "price": 524,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product9.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 3.9,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Product 10",
+    "price": 1412,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product10.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.5,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Product 11",
+    "price": 1867,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product11.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Product 12",
+    "price": 961,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product12.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 3.7,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Product 13",
+    "price": 469,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product13.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.9,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Product 14",
+    "price": 1745,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product14.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Product 15",
+    "price": 1475,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product15.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.9,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Product 16",
+    "price": 1163,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product16.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.2,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Product 17",
+    "price": 334,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product17.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Product 18",
+    "price": 468,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product18.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Product 19",
+    "price": 521,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product19.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Product 20",
+    "price": 1487,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product20.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Product 21",
+    "price": 1637,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product21.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Product 22",
+    "price": 1346,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product22.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Product 23",
+    "price": 1775,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product23.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Product 24",
+    "price": 1263,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product24.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.8,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Product 25",
+    "price": 887,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product25.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Product 26",
+    "price": 1746,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product26.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Product 27",
+    "price": 1500,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product27.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.2,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Product 28",
+    "price": 929,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product28.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Product 29",
+    "price": 1437,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product29.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Product 30",
+    "price": 1628,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product30.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.9,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Product 31",
+    "price": 982,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product31.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 3.9,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Product 32",
+    "price": 1783,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product32.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Product 33",
+    "price": 1362,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product33.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.6,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Product 34",
+    "price": 1057,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product34.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Product 35",
+    "price": 1652,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product35.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Product 36",
+    "price": 1208,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product36.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Product 37",
+    "price": 803,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product37.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 3.7,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Product 38",
+    "price": 1845,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product38.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Product 39",
+    "price": 1589,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product39.jpg",
+    "sizes": [
+      "6",
+      7,
+      8,
+      9,
+      10
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Product 40",
+    "price": 1450,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product40.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.8,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Product 41",
+    "price": 1593,
+    "category": "Women's Tops",
+    "description": "Sample description.",
+    "image": "/images/products/product41.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.5,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Product 42",
+    "price": 1278,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product42.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Product 43",
+    "price": 1402,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product43.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Product 44",
+    "price": 1727,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product44.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.6,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Product 45",
+    "price": 1081,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product45.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.2,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Product 46",
+    "price": 1493,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product46.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Product 47",
+    "price": 1649,
+    "category": "Men's Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product47.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.5,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Product 48",
+    "price": 987,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product48.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 3.9,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Product 49",
+    "price": 1595,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product49.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Product 50",
+    "price": 1347,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product50.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Product 51",
+    "price": 1023,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product51.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.8,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Product 52",
+    "price": 1705,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product52.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Product 53",
+    "price": 1652,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product53.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Product 54",
+    "price": 1744,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product54.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.5,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Product 55",
+    "price": 1797,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product55.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.6,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Product 56",
+    "price": 1128,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product56.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Product 57",
+    "price": 1355,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product57.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Product 58",
+    "price": 1736,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product58.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.8,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Product 59",
+    "price": 1174,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product59.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.5,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Product 60",
+    "price": 1383,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product60.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Product 61",
+    "price": 1720,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product61.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.6,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Product 62",
+    "price": 1401,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product62.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Product 63",
+    "price": 1580,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product63.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Product 64",
+    "price": 1024,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product64.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.2,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Product 65",
+    "price": 1698,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product65.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Product 66",
+    "price": 1102,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product66.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.9,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Product 67",
+    "price": 1554,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product67.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.8,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Product 68",
+    "price": 1168,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product68.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Product 69",
+    "price": 1732,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product69.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.5,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Product 70",
+    "price": 1350,
+    "category": "Jackets & Hoodies",
+    "description": "Sample description.",
+    "image": "/images/products/product70.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.3,
+    "tags": [
+      "Women",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Product 71",
+    "price": 1499,
+    "category": "Men's Jeans & Pants",
+    "description": "Sample description.",
+    "image": "/images/products/product71.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.6,
+    "tags": [
+      "Men",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Product 72",
+    "price": 1058,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product72.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.0,
+    "tags": [
+      "Women",
+      "Shoes"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Product 73",
+    "price": 1605,
+    "category": "Men's T-Shirts",
+    "description": "Sample description.",
+    "image": "/images/products/product73.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "rating": 4.7,
+    "tags": [
+      "Men",
+      "Topwear"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Product 74",
+    "price": 1420,
+    "category": "Women's Jeans",
+    "description": "Sample description.",
+    "image": "/images/products/product74.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "rating": 4.1,
+    "tags": [
+      "Women",
+      "Bottomwear"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "Product 75",
+    "price": 1782,
+    "category": "Ethnic Wear",
+    "description": "Sample description.",
+    "image": "/images/products/product75.jpg",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.4,
+    "tags": [
+      "Men",
+      "Shoes"
+    ]
+  }
+]
